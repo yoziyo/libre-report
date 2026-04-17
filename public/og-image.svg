@@ -1,0 +1,24 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="36" fill="#FDFDF8"/>
+  <rect x="36" y="36" width="1128" height="558" rx="28" fill="#F7F5EE" stroke="#D8D5C8" stroke-width="2"/>
+  <rect x="88" y="104" width="140" height="40" rx="999" fill="#FFF1EA" stroke="#F54E00" stroke-opacity="0.15"/>
+  <text x="158" y="130" text-anchor="middle" fill="#F54E00" font-size="18" font-family="IBM Plex Sans, Arial, sans-serif" font-weight="700">
+    Libre CSV
+  </text>
+  <text x="88" y="236" fill="#1F231A" font-size="64" font-family="IBM Plex Sans, Arial, sans-serif" font-weight="700">
+    시간 기반 혈당 분석
+  </text>
+  <text x="88" y="300" fill="#4D4F46" font-size="28" font-family="IBM Plex Sans, Arial, sans-serif">
+    CSV 업로드 후 혈당 추이, 수치 기록, 메모를 한 페이지에서 빠르게 탐색합니다.
+  </text>
+  <rect x="88" y="372" width="1024" height="170" rx="24" fill="#FFFCF6" stroke="#D8D5C8"/>
+  <path d="M136 486C190.667 468 245.333 450 300 450C354.667 450 409.333 474 464 474C518.667 474 573.333 426 628 426C682.667 426 737.333 468 792 468C846.667 468 901.333 402 956 402C1010.67 402 1065.33 426 1120 438" stroke="#23251D" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="628" cy="426" r="12" fill="#3568E6" stroke="#FFFDF8" stroke-width="6"/>
+  <rect x="764" y="146" width="292" height="112" rx="20" fill="#FFFCF6" stroke="#D8D5C8"/>
+  <text x="796" y="194" fill="#1F231A" font-size="24" font-family="IBM Plex Sans, Arial, sans-serif" font-weight="700">
+    수치 기록 + 메모 연결
+  </text>
+  <text x="796" y="230" fill="#65675E" font-size="20" font-family="IBM Plex Sans, Arial, sans-serif">
+    필터 · 포커스 · 히트맵 지원
+  </text>
+</svg>

@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --background: #fdfdf8;
+  --foreground: #4d4f46;
+  --headline: #23251d;
+  --card: #fffef8;
+  --card-foreground: #4d4f46;
+  --popover: #fffef8;
+  --popover-foreground: #23251d;
+  --muted: #eeefe9;
+  --muted-foreground: #65675e;
+  --secondary: #e5e7e0;
+  --secondary-foreground: #4d4f46;
+  --input: #eeefe9;
+  --input-foreground: #374151;
+  --input-border: #b6b7af;
+  --border: #bfc1b7;
+  --primary: #1e1f23;
+  --primary-foreground: #fdfdf8;
+  --accent: #f54e00;
+  --accent-foreground: #fdfdf8;
+  --accent-soft: #fff1ea;
+  --highlight: #f7a501;
+  --highlight-soft: #fff7df;
+  --tan: #d4c9b8;
+  --tan-foreground: #23251d;
+  --ring: rgba(59, 130, 246, 0.5);
+  --grid: #dfe2d8;
+  --chart-historical: #23251d;
+  --chart-scan: #7d806f;
+  --chart-event: #f54e00;
+  --chart-threshold: #b17816;
+  --radius-2xs: 2px;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+  --space-1: 2px;
+  --space-2: 4px;
+  --space-3: 6px;
+  --space-4: 8px;
+  --space-5: 12px;
+  --space-6: 16px;
+  --space-7: 24px;
+  --space-8: 32px;
+  --space-9: 40px;
+  --space-10: 48px;
+  --space-11: 64px;
+  --shadow-subtle:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 1px 0 rgba(35, 37, 29, 0.06);
+  --shadow-float: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+@theme inline {
+  --font-sans: 'IBM Plex Sans', 'IBM Plex Sans Variable', -apple-system,
+    BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', ui-monospace, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-headline: var(--headline);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-input: var(--input);
+  --color-input-foreground: var(--input-foreground);
+  --color-input-border: var(--input-border);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-soft: var(--accent-soft);
+  --color-highlight: var(--highlight);
+  --color-highlight-soft: var(--highlight-soft);
+  --color-tan: var(--tan);
+  --color-tan-foreground: var(--tan-foreground);
+  --color-ring: var(--ring);
+  --color-grid: var(--grid);
+  --color-chart-historical: var(--chart-historical);
+  --color-chart-scan: var(--chart-scan);
+  --color-chart-event: var(--chart-event);
+  --color-chart-threshold: var(--chart-threshold);
+}
+
+* {
+  box-sizing: border-box;
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--background);
+  color: var(--foreground);
+  font-family:
+    'IBM Plex Sans', 'IBM Plex Sans Variable', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+code {
+  font-family: 'IBM Plex Mono', 'SFMono-Regular', ui-monospace, monospace;
+}
+
+::selection {
+  background: rgba(245, 78, 0, 0.14);
+  color: var(--headline);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
