@@ -4,9 +4,15 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom'
 const AnalysisPage = lazy(() => import('./pages/analysis-page'))
 const ShowcasePage = lazy(() => import('./pages/showcase-page'))
 
+const routerBasename = (() => {
+  const baseUrl = import.meta.env.BASE_URL ?? '/'
+  const normalized = baseUrl.replace(/\/+$/, '')
+  return normalized || undefined
+})()
+
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={routerBasename}>
       <div className="min-h-screen bg-background text-foreground">
         <Suspense
           fallback={

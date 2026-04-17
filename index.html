@@ -31,6 +31,25 @@
     />
     <meta name="twitter:image" content="/og-image.svg" />
     <title>Libre CSV 시간 기반 혈당 분석 | Libre CSV 분석기</title>
+    <script type="text/javascript">
+      (function (location) {
+        if (!location.search.startsWith('?/')) return
+
+        const decoded = location.search
+          .slice(1)
+          .split('&')
+          .map(function (segment) {
+            return segment.replace(/~and~/g, '&')
+          })
+          .join('?')
+
+        const pathname = location.pathname.endsWith('/')
+          ? location.pathname.slice(0, -1)
+          : location.pathname
+
+        window.history.replaceState(null, '', pathname + decoded + location.hash)
+      })(window.location)
+    </script>
   </head>
   <body>
     <div id="root"></div>
